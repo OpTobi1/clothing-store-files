@@ -1,0 +1,5 @@
+MyStore
+3
+shirt 101 80
+pants 102 120
+shirt 103 90
